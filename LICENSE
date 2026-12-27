@@ -1,0 +1,58 @@
+拾级英语 · shiji-yingyu
+Copyright © 2026 zijieliu55-ops. All rights reserved.
+版权所有 © 2026 zijieliu55-ops。保留所有权利。
+
+中文
+----
+
+本仓库为公开可见的专有软件项目，不是开源软件。除第三方组件、商标及另有
+书面注明的材料外，本仓库中的原创源代码、文档、界面设计、图标、课程文本、
+练习题、解析、配套 Skill 及其修改版本（以下简称“本项目”）的著作权及其他
+相关权利归 zijieliu55-ops（以下简称“版权所有者”）所有。
+
+本仓库公开可见仅方便他人查看、评估和了解本项目，不构成对任何开源许可证
+（包括但不限于 MIT、Apache-2.0、GPL、LGPL、AGPL、BSD）或其他著作财产权
+许可的授予。除适用法律明确允许、GitHub 服务条款明确允许，或版权所有者另行
+书面许可外，任何个人或组织不得复制、修改、翻译、改编、汇编、发布、分发、
+转许可、出租、出售、商用或以其他方式利用本项目的全部或任何部分，也不得
+移除或篡改本声明或其他权利声明。版权所有者未明示授予的权利均予保留。
+
+第三方库、Python 运行时、打包工具、字体、商标等由其各自权利人享有，不因
+本声明而归属版权所有者；其使用须遵守各自的许可证、商标政策及其他条款。
+本软件按“现状”提供，不附带任何明示或默示的担保，报名、考试结果、第三方
+AI 输出和外部服务可用性不在保证范围内。
+
+如需复制、再分发、商用、二次开发或其他超出上述范围的授权，请事先取得版权
+所有者单独的书面许可。本声明不构成法律意见；具体权利范围以适用法律及版权
+所有者与相关方另行签署的书面协议为准。
+
+English
+-------
+
+This repository is a publicly visible, proprietary project. It is NOT open
+source. Unless otherwise expressly stated in writing, copyright and all other
+rights in the original source code, documentation, interface designs, icons,
+course texts, exercises, explanations, the companion Skill, and modifications
+thereof (the "Project") are owned by zijieliu55-ops (the "Copyright Owner").
+All rights not expressly granted are reserved.
+
+Public visibility is provided only for viewing and evaluating the Project and
+does not grant any license under MIT, Apache-2.0, GPL, LGPL, AGPL, BSD, or any
+other open-source or proprietary license. Except as expressly permitted by
+applicable law, by GitHub's Terms of Service, or by a separate prior written
+permission of the Copyright Owner, no person or entity may copy, modify,
+translate, adapt, compile, publish, distribute, sublicense, rent, sell, use
+commercially, or otherwise exploit the Project, in whole or in part, or remove
+or alter any copyright or proprietary notice.
+
+Third-party libraries, the Python runtime, packaging tools, fonts, trademarks,
+and other third-party components remain subject to their respective owners'
+licenses, policies, and other terms. THE PROJECT IS PROVIDED "AS IS", WITHOUT
+EXPRESS OR IMPLIED WARRANTIES; examination results, third-party AI output, and
+external service availability are not guaranteed.
+
+To request permission to reproduce, redistribute, use commercially, or create
+derivative works beyond the above scope, obtain the Copyright Owner's separate
+prior written permission. This notice is not legal advice; the scope of rights
+is governed by applicable law and any written agreement with the Copyright
+Owner.
