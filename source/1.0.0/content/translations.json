@@ -1,0 +1,134 @@
+[
+  {
+    "id": "t01", "short_title": "英译中：每天六点起床", "type": "en-zh", "level": 1, "minutes": 20,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "I get up at six every morning.",
+    "hints": ["先找主语 I 和动作 get up。", "every morning 表示“每天早上”。", "at six 是时间“在六点”。"],
+    "reference": "我每天早上六点起床。",
+    "groups": [
+      {"label": "“我”", "terms": ["我"]},
+      {"label": "“每天早上”", "terms": ["每天","每日","每早","每个早上"]},
+      {"label": "“六点”", "terms": ["六点","6点","六时","6时"]},
+      {"label": "“起床”", "terms": ["起床","起来","起身"]}
+    ]
+  },
+  {
+    "id": "t02", "short_title": "英译中：下班后拍照", "type": "en-zh", "level": 1, "minutes": 20,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "She likes taking photos after work.",
+    "hints": ["like + doing 可以表示长期喜欢做某事。", "take photos 是“拍照”。", "after work 表示“下班后／工作后”。"],
+    "reference": "她下班后喜欢拍照。",
+    "groups": [
+      {"label": "“她”", "terms": ["她"]},
+      {"label": "“喜欢”", "terms": ["喜欢","爱","喜爱"]},
+      {"label": "“拍照”", "terms": ["拍照","照相","拍照片","摄影"]},
+      {"label": "“下班后／工作后”", "terms": ["下班后","下班之后","工作后","工作之后","做完工作后","结束工作后"]}
+    ]
+  },
+  {
+    "id": "t03", "short_title": "英译中：商店何时开门", "type": "en-zh", "level": 2, "minutes": 20,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "The shop opens at ten on Mondays.",
+    "hints": ["The shop 是主语，opens 是“开门／营业”。", "on Mondays 表示“每周一”，不是只在这个周一。", "at ten 表示钟点“十点”。"],
+    "reference": "这家商店每周一十点开门。",
+    "groups": [
+      {"label": "“商店”", "terms": ["商店","店","店铺","商铺"]},
+      {"label": "“每周一”", "terms": ["每周一","每星期一","周一","星期一"]},
+      {"label": "“十点”", "terms": ["十点","10点","十时","10时"]},
+      {"label": "“开门／营业”", "terms": ["开门","营业","开店","开始营业"]}
+    ]
+  },
+  {
+    "id": "t04", "short_title": "中译英：我每天六点起床", "type": "zh-en", "level": 1, "minutes": 20,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "我每天六点起床。",
+    "hints": ["主语是 I，一般现在时。", "“起床”是 get up。", "“在六点”用 at six；“每天”用 every day 或 every morning。"],
+    "reference": "I get up at six every day.",
+    "acceptable": ["i get up at six every day","i get up at six every morning","i get up at six oclock every day","i get up at six oclock every morning","every day i get up at six"],
+    "groups": [
+      {"label": "I", "terms": ["i"]},
+      {"label": "get up", "terms": ["get up"]},
+      {"label": "at six", "terms": ["at six","at 6"]},
+      {"label": "every day / every morning", "terms": ["every day","every morning"]}
+    ]
+  },
+  {
+    "id": "t05", "short_title": "中译英：下班后喜欢拍照", "type": "zh-en", "level": 1, "minutes": 20,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "她下班后喜欢拍照。",
+    "hints": ["主语 she 是第三人称单数，like 要变成 likes。", "like 后可以接 taking：like taking photos。", "“下班后”可以说 after work。"],
+    "reference": "She likes taking photos after work.",
+    "acceptable": ["she likes taking photos after work","she likes taking photos after she finishes work","she likes taking photos after she finishes her work","she likes to take photos after work","she likes to take photos after she finishes work"],
+    "groups": [
+      {"label": "she", "terms": ["she"]},
+      {"label": "likes", "terms": ["likes"]},
+      {"label": "taking photos / taking pictures", "terms": ["taking photos","taking pictures","take photos","take pictures"]},
+      {"label": "after work", "terms": ["after work","after she finishes work","after she finishes her work"]}
+    ]
+  },
+  {
+    "id": "t06", "short_title": "中译英：周一十点开门", "type": "zh-en", "level": 2, "minutes": 20,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "这家商店每周一十点开门。",
+    "hints": ["“这家商店”是单数，主语可以用 the shop 或 this shop。", "每周一做一般现在时，open 变成 opens。", "“十点”用 at ten；每周一用 on Mondays。"],
+    "reference": "The shop opens at ten on Mondays.",
+    "acceptable": ["the shop opens at ten on mondays","this shop opens at ten on mondays","the shop opens at 10 on mondays","this shop opens at 10 on mondays","the store opens at ten on mondays","this store opens at ten on mondays"],
+    "groups": [
+      {"label": "the/this shop/store", "terms": ["the shop","this shop","the store","this store"]},
+      {"label": "opens", "terms": ["opens"]},
+      {"label": "at ten", "terms": ["at ten","at 10"]},
+      {"label": "on Mondays", "terms": ["on mondays"]}
+    ]
+  },
+  {
+    "id": "t07", "short_title": "翻译填空：I ___ a doctor", "type": "fill", "level": 1, "minutes": 10,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "I ___ a doctor. 根据中文“我是一名医生”，填 be 动词。",
+    "hints": ["先看主语 I。", "be 动词有 am、is、are，I 和哪个搭配？"],
+    "reference": "I am a doctor.",
+    "acceptable": ["am"]
+  },
+  {
+    "id": "t08", "short_title": "翻译填空：She ___ English", "type": "fill", "level": 1, "minutes": 10,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "她每天学英语。→ She ___ English every day. 填 study 的适当形式。",
+    "hints": ["主语 she 是第三人称单数。", "一般现在时 study 以“辅音字母 + y”结尾。"],
+    "reference": "She studies English every day.",
+    "acceptable": ["studies"]
+  },
+  {
+    "id": "t09", "short_title": "翻译填空：like ___ photos", "type": "fill", "level": 1, "minutes": 10,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "她下班后喜欢拍照。→ She likes ___ photos after work. 填 take 的适当形式。",
+    "hints": ["like 后表达喜欢的动作，可以用 -ing 形式。", "take 以不发音的 e 结尾，去 e 加 -ing。"],
+    "reference": "She likes taking photos after work.",
+    "acceptable": ["taking"]
+  },
+  {
+    "id": "t10", "short_title": "句子重组：我每天六点起床", "type": "reorder", "level": 1, "minutes": 15,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "把词块排成“我每天六点起床。”",
+    "hints": ["主语 I 放在最前。", "动作 get up 紧跟主语。", "先写钟点 at six，再写 every day。"],
+    "reference": "I get up at six every day.",
+    "tokens": ["I", "get", "up", "at", "six", "every", "day"],
+    "acceptable": ["i get up at six every day","every day i get up at six"]
+  },
+  {
+    "id": "t11", "short_title": "句子重组：她下班后喜欢拍照", "type": "reorder", "level": 1, "minutes": 15,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "把词块排成“她下班后喜欢拍照。”",
+    "hints": ["She likes 开头。", "like 后面接 taking。", "after work 放在后面说明时间。"],
+    "reference": "She likes taking photos after work.",
+    "tokens": ["She", "likes", "taking", "photos", "after", "work"],
+    "acceptable": ["she likes taking photos after work","after work she likes taking photos"]
+  },
+  {
+    "id": "t12", "short_title": "句子重组：商店周一十点开门", "type": "reorder", "level": 2, "minutes": 15,
+    "source": "应用内置原创翻译短练（补充练习，非资料原文）。",
+    "prompt": "把词块排成“这家商店每周一十点开门。”",
+    "hints": ["The shop 作主语。", "开门 opens 放在主语后。", "先写开门时间 at ten，再写 on Mondays。"],
+    "reference": "The shop opens at ten on Mondays.",
+    "tokens": ["The", "shop", "opens", "at", "ten", "on", "Mondays"],
+    "acceptable": ["the shop opens at ten on mondays"]
+  }
+]

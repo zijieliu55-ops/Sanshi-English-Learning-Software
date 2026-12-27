@@ -1,0 +1,59 @@
+{
+  "minutes": 15,
+  "intro": "这不是考试。不会的题可以选择“不确定”，它帮助我把起点放准，不会影响你开始学。五个领域都作答，或明确选择暂不测，才生成计划。",
+  "domains": [
+    {
+      "id": "letters",
+      "title": "字母与大小写",
+      "intro": "看看字母顺序和大小写对应是否已经熟悉。",
+      "questions": [
+        {"id": "le1", "type": "choice", "prompt": "按字母表顺序，C 后面的两个字母是？", "options": ["D、E", "E、F", "B、D"], "answer": 0, "explanation": "字母表顺序是 A B C D E F…，所以 C 后面是 D、E。"},
+        {"id": "le2", "type": "choice", "prompt": "小写字母 g 对应哪个大写字母？", "options": ["G", "J", "Q"], "answer": 0, "explanation": "g 的大写是 G。"},
+        {"id": "le3", "type": "text", "prompt": "请按顺序写出字母 A 到 F，可以加空格。", "accept": ["abcdef"], "display_answer": "A B C D E F", "placeholder": "不会可以填“不确定”", "explanation": "A B C D E F 是字母表开头连续的六个字母。"}
+      ]
+    },
+    {
+      "id": "phonics",
+      "title": "基础辨音",
+      "intro": "不用识音标。这里只看看能否听出或区分最基础的字母音；系统朗读是可选辅助。",
+      "questions": [
+        {"id": "ph1", "type": "choice", "prompt": "book 和 bag 的开头音（第一个音）相同吗？", "options": ["相同", "不同"], "answer": 0, "explanation": "两个词都以 b 代表的 /b/ 音开头。"},
+        {"id": "ph2", "type": "choice", "prompt": "cat、hat、bat、dog 中，哪一个词的结尾音和另外三个不同？", "options": ["cat", "hat", "bat", "dog"], "answer": 3, "explanation": "cat、hat、bat 都以 /t/ 结尾；dog 以 /g/ 结尾。"},
+        {"id": "ph3", "type": "choice", "prompt": "下面哪个词和 big 的开头音相同？", "options": ["bag", "dig", "pig"], "answer": 0, "explanation": "big 和 bag 的开头都是 /b/；dig 和 pig 的开头分别是 /d/、/p/。"}
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "title": "高频词认读与拼写",
+      "intro": "先看认读，再看最常用词的拼写，不考偏词。",
+      "questions": [
+        {"id": "vo1", "type": "choice", "prompt": "day 的意思是？", "options": ["天；白天", "工作", "朋友"], "answer": 0, "explanation": "day 表示“天；白天”。"},
+        {"id": "vo2", "type": "choice", "prompt": "work 的意思是？", "options": ["工作", "朋友", "书"], "answer": 0, "explanation": "work 可以表示“工作”，也可作动词“工作”。"},
+        {"id": "vo3", "type": "choice", "prompt": "friend 的意思是？", "options": ["老师", "朋友", "家庭"], "answer": 1, "explanation": "friend 是“朋友”。"},
+        {"id": "vo4", "type": "choice", "prompt": "book 的意思是？", "options": ["水", "书", "食物"], "answer": 1, "explanation": "book 是“书”。"},
+        {"id": "vo5", "type": "text", "prompt": "请拼写“水”的英文单词。", "accept": ["water"], "display_answer": "water", "placeholder": "不会可以填“不确定”", "explanation": "“水”是 water。"}
+      ]
+    },
+    {
+      "id": "grammar",
+      "title": "基础句型与动词",
+      "intro": "重点看 be 动词、一般现在时和第三人称单数，不在这里考长难句。",
+      "questions": [
+        {"id": "gr1", "type": "choice", "prompt": "I ___ a student. 选出合适的词。", "options": ["am", "is", "are"], "answer": 0, "explanation": "I 后面用 am：I am a student."},
+        {"id": "gr2", "type": "choice", "prompt": "She ___ English every day.", "options": ["study", "studies", "studying"], "answer": 1, "explanation": "主语 she 是第三人称单数，一般现在时的动词用 studies。"},
+        {"id": "gr3", "type": "choice", "prompt": "They ___ my friends.", "options": ["am", "is", "are"], "answer": 2, "explanation": "they 后面用 are：They are my friends."},
+        {"id": "gr4", "type": "text", "prompt": "He ___ Chinese every day.（填 study 的适当形式）", "accept": ["studies"], "display_answer": "studies", "placeholder": "填一个英文单词", "explanation": "主语 he 是第三人称单数，study 把 y 变 i 再加 es，得到 studies。"}
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "短句阅读与找依据",
+      "intro": "读很短的两段话，再回答细节和原因题。可以回看原文。",
+      "questions": [
+        {"id": "re1", "type": "choice", "passage": "Li Ming is a bus driver. He gets up at six every morning. He goes to work by bus.", "prompt": "Li Ming 每天早上几点起床？", "options": ["六点", "七点", "八点"], "answer": 0, "explanation": "第二句直接说 He gets up at six every morning，所以是六点。"},
+        {"id": "re2", "type": "choice", "passage": "Li Ming is a bus driver. He gets up at six every morning. He goes to work by bus.", "prompt": "Li Ming 怎么去上班？", "options": ["开车", "乘公交车", "步行"], "answer": 1, "explanation": "最后一句 He goes to work by bus 中 by bus 是“乘公交车”。"},
+        {"id": "re3", "type": "choice", "passage": "Amy starts work at nine. On Mondays, the shop opens at ten. So she has one hour to read before work.", "prompt": "为什么 Amy 星期一上班前能读一小时书？", "options": ["她九点才起床", "商店十点才开门", "她星期一不用上班"], "answer": 1, "explanation": "文本说星期一商店十点开门，而她通常九点开始工作；她十点开门前的一小时可以读书。关键依据是 the shop opens at ten。"}
+      ]
+    }
+  ]
+}

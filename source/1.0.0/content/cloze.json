@@ -1,0 +1,37 @@
+[
+  {
+    "id": "c1", "title": "Tom's Morning", "level": 1, "minutes": 20,
+    "source": "应用内置原创短完形（补充练习，非资料原文）。",
+    "text": "Tom is a student. He {{1}} up at six every morning. He has breakfast at home. Then he goes to school {{2}} bus. He likes English, {{3}} he practices a little every day. At night, he usually {{4}} for twenty minutes before bed.",
+    "blanks": [
+      {"number": 1, "options": ["get", "gets", "getting"], "answer": 1, "clue": "主语 He 是第三人称单数，every morning 表明是一般现在时。", "explanation": "get up 是“起床”。主语 he 后，一般现在时动词加 s，得到 gets。"},
+      {"number": 2, "options": ["by", "on", "with"], "answer": 0, "clue": "空格后是 bus，前面说“去上学”。", "explanation": "by bus 是固定搭配“乘公交车”。by 后面直接接交通工具，不加 the。"},
+      {"number": 3, "options": ["but", "and", "so"], "answer": 1, "clue": "“喜欢英语”和“每天练一点”是顺承关系。", "explanation": "and 连接两个一致的信息；but 表转折，so 表因果，都放在这里不合适。"},
+      {"number": 4, "options": ["read", "reads", "reading"], "answer": 1, "clue": "usually 表示习惯；主语 he 是第三人称单数。", "explanation": "一般现在时里 he 后的实义动词用第三人称单数形式 reads。"}
+    ]
+  },
+  {
+    "id": "c2", "title": "A New Habit", "level": 2, "minutes": 20,
+    "source": "应用内置原创短完形（补充练习，非资料原文）。",
+    "text": "Last month, I decided to take a short walk after dinner. At first, it {{1}} hard because I was tired. I almost gave up. However, I told myself to try for just ten minutes. After a week, I began to feel more awake in the evening. I also {{2}} a small app to record my walks. Now I usually {{3}} for twenty minutes. My friend Lily often walks with me. She says the habit {{4}} her sleep better too. One small change does not solve every problem, {{5}} it can give us confidence to continue.",
+    "blanks": [
+      {"number": 1, "options": ["feel", "felt", "feeling"], "answer": 1, "clue": "Last month 和后面的 because I was tired 都在提示过去。", "explanation": "整段在说上个月开始的事，it 后要用过去式 felt。"},
+      {"number": 2, "options": ["use", "used", "using"], "answer": 1, "clue": "also 前一句是 I began，这里仍在讲过去发生的事。", "explanation": "描述当时“用一个软件记录”，用一般过去时 used。"},
+      {"number": 3, "options": ["walk", "walks", "walking"], "answer": 0, "clue": "Now、usually 和主语 I，后面直接作谓语。", "explanation": "主语 I 不是第三人称单数，一般现在时用原形 walk。"},
+      {"number": 4, "options": ["make", "makes", "making"], "answer": 1, "clue": "She says 后面的宾语从句中，主语是 the habit。", "explanation": "the habit 是单数，一般现在时 make 变 makes。"},
+      {"number": 5, "options": ["so", "but", "because"], "answer": 1, "clue": "前半句说“不能解决所有问题”，后半句说“能给我们继续的信心”，语义相反。", "explanation": "but 表示转折；so 表结果，because 表原因。"}
+    ]
+  },
+  {
+    "id": "c3", "title": "Learning from Mistakes", "level": 3, "minutes": 25,
+    "source": "应用内置原创短完形（补充练习，非资料原文）。",
+    "text": "Many of us are afraid of making mistakes. We think a mistake {{1}} that we are not good enough. In fact, mistakes can be useful if we look at them carefully. For example, when I first learned to write English sentences, I often wrote “I like read”. My teacher showed me that like can be followed {{2}} an -ing form, as in “I like reading”. I began to notice this pattern when I read simple stories. I also kept a small notebook for my errors. Every Sunday, I read it {{3}} and corrected a few sentences again. This habit takes only ten minutes, {{4}} it has helped me more than any long worksheet. The goal is not to avoid every mistake. The goal is to learn {{5}} each one and do a little better next time.",
+    "blanks": [
+      {"number": 1, "options": ["mean", "means", "meaning"], "answer": 1, "clue": "主语是 a mistake，后面 that 引导宾语从句，空格处作谓语。", "explanation": "主语 a mistake 是单数，一般现在时用 means。全句：一个错误意味着我们不够好。"},
+      {"number": 2, "options": ["by", "with", "in"], "answer": 0, "clue": "前面是 can be followed，考虑“被……跟随/后面接”的搭配。", "explanation": "be followed by 表示“后面紧跟着……”。like can be followed by an -ing form：like 后面可以接 -ing 形式。"},
+      {"number": 3, "options": ["careful", "carefully", "care"], "answer": 1, "clue": "空格说明“读”的方式，句子已有主语和动词。", "explanation": "修饰实义动词 read 要用副词 carefully，表示“仔细地”。careful 是形容词。"},
+      {"number": 4, "options": ["so", "but", "because"], "answer": 1, "clue": "“只花十分钟”与“帮助却比任何长练习册都大”形成对比。", "explanation": "but 连接转折。注意英语中同一对分句不同时用 but 和 although。"},
+      {"number": 5, "options": ["from", "with", "of"], "answer": 0, "clue": "空格前是 learn，后面是 each one（每一个错误），考虑“从……中学”的固定搭配。", "explanation": "learn from 表示“从……中学习”。learn from each one＝从每一个错误中学习。"}
+    ]
+  }
+]

@@ -1,0 +1,642 @@
+[
+  {
+    "id": "r1",
+    "title": "My Workday",
+    "level": 1,
+    "minutes": 15,
+    "source": "应用内置原创短练（补充讲解，非资料原文）。阅读能力建立后，再到“资料库”读《书虫》入门级的短句。",
+    "paragraphs": [
+      "I am Li Hua. I get up at six every morning.",
+      "I have breakfast at home. Then I go to work by bus. I start work at eight.",
+      "After work, I read for twenty minutes. I like learning English."
+    ],
+    "glossary": [
+      {
+        "word": "get up",
+        "meaning": "起床"
+      },
+      {
+        "word": "breakfast",
+        "meaning": "早餐"
+      },
+      {
+        "word": "by bus",
+        "meaning": "乘公交车"
+      },
+      {
+        "word": "after work",
+        "meaning": "下班后"
+      }
+    ],
+    "sentences": [
+      {
+        "en": "I have breakfast at home.",
+        "breakdown": "I（主语）＋ have（谓语）＋ breakfast（宾语）＋ at home（地点）",
+        "zh": "我在家吃早饭。",
+        "grammar_note": "一般现在时表示日常习惯；have breakfast 是“吃早饭”，have 随 I 用原形。at home 表示“在家”。",
+        "grammar_refs": [
+          "g02",
+          "g03"
+        ],
+        "local_grammar_complete": true
+      },
+      {
+        "en": "Then I go to work by bus.",
+        "breakdown": "Then（然后）＋ I（主语）＋ go to work（去上班）＋ by bus（乘公交车）",
+        "zh": "然后我乘公交车去上班。",
+        "grammar_note": "Then 是“然后”，放句首引出一条先后的动作；go to work 是固定搭配“去上班”，by bus 表示交通方式。",
+        "grammar_refs": [
+          "g02",
+          "g03"
+        ],
+        "local_grammar_complete": true
+      },
+      {
+        "en": "After work, I read for twenty minutes.",
+        "breakdown": "After work（下班后）＋ I（主语）＋ read（读书）＋ for twenty minutes（持续二十分钟）",
+        "zh": "下班后，我读二十分钟书。",
+        "grammar_note": "After work 是时间状语“下班后”，放句首用逗号隔开；read 在这里是“读书”；for twenty minutes 用 for 加时间段表示持续多久。",
+        "grammar_refs": [
+          "g02",
+          "g03"
+        ],
+        "local_grammar_complete": false
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Li Hua gets up at ___.",
+        "options": [
+          "six",
+          "seven",
+          "eight"
+        ],
+        "answer": 0,
+        "evidence": "I get up at six every morning.",
+        "explanation": "第二句直接给出 get up at six：六点起床。eight 是他开始工作的时间，不要混用。"
+      },
+      {
+        "prompt": "How does Li Hua go to work?",
+        "options": [
+          "By car.",
+          "By bus.",
+          "On foot."
+        ],
+        "answer": 1,
+        "evidence": "Then I go to work by bus.",
+        "explanation": "by bus 表示“乘公交车”；by car 是开车，on foot 是步行。"
+      },
+      {
+        "prompt": "What does Li Hua do after work?",
+        "options": [
+          "He reads for twenty minutes.",
+          "He has breakfast.",
+          "He starts work."
+        ],
+        "answer": 0,
+        "evidence": "After work, I read for twenty minutes.",
+        "explanation": "after work 后面的动作是 read，持续 twenty minutes。"
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "title": "A Busy Morning",
+    "level": 1,
+    "minutes": 15,
+    "source": "应用内置原创短练（补充讲解，非资料原文）。",
+    "paragraphs": [
+      "Anna is a nurse. She starts work at seven in the morning. She has a quick breakfast at home.",
+      "At noon, she has a short break. She usually walks outside for ten minutes.",
+      "After work, she is tired, but she still reads for fifteen minutes. She says small habits are important."
+    ],
+    "glossary": [
+      {
+        "word": "nurse",
+        "meaning": "护士"
+      },
+      {
+        "word": "quick",
+        "meaning": "快的；匆匆的"
+      },
+      {
+        "word": "break",
+        "meaning": "休息"
+      },
+      {
+        "word": "habit",
+        "meaning": "习惯"
+      }
+    ],
+    "sentences": [
+      {
+        "en": "At noon, she has a short break.",
+        "breakdown": "At noon（中午）＋ she（主语）＋ has（有）＋ a short break（一次短休息）",
+        "zh": "中午，她短暂休息一下。",
+        "grammar_note": "At noon 是时间状语“在中午”；she 是第三人称单数，一般现在时的 have 要变成 has。a short break 是“一次短暂的休息”。",
+        "grammar_refs": [
+          "g03",
+          "g08"
+        ],
+        "local_grammar_complete": true
+      },
+      {
+        "en": "She usually walks outside for ten minutes.",
+        "breakdown": "She＋usually（通常）＋walks（散步）＋outside（外面）＋for ten minutes（十分钟）",
+        "zh": "她通常在外面走十分钟。",
+        "grammar_note": "usually 是频率副词“通常”，放在实义动词 walks 前；she 是第三人称单数，所以 walk 要写成 walks。for ten minutes 表示持续时间。",
+        "grammar_refs": [
+          "g03",
+          "g02"
+        ],
+        "local_grammar_complete": false
+      },
+      {
+        "en": "After work, she is tired, but she still reads for fifteen minutes.",
+        "breakdown": "After work（下班后）＋she is tired（她累了）＋but（但是）＋she still reads（她仍然读书）",
+        "zh": "下班后她很累，但仍然读十五分钟书。",
+        "grammar_note": "这是由 but 连接的两个分句：be 动词 is + 形容词 tired 说“她累了”，实义动词 reads 说“她读书”。两个分句各有自己的谓语，still 放在 reads 前。",
+        "grammar_refs": [
+          "g01",
+          "g03",
+          "g10"
+        ],
+        "local_grammar_complete": true
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When does Anna start work?",
+        "options": [
+          "At seven in the morning.",
+          "At noon.",
+          "At nine in the evening."
+        ],
+        "answer": 0,
+        "evidence": "She starts work at seven in the morning.",
+        "explanation": "start work 后的时间是 at seven in the morning。"
+      },
+      {
+        "prompt": "What does Anna usually do at noon?",
+        "options": [
+          "She reads a long book.",
+          "She walks outside for ten minutes.",
+          "She starts work."
+        ],
+        "answer": 1,
+        "evidence": "At noon, she has a short break. She usually walks outside for ten minutes.",
+        "explanation": "at noon 后面说她短暂休息，通常走到外面十分钟。"
+      },
+      {
+        "prompt": "Which sentence is true about Anna after work?",
+        "options": [
+          "She is tired and stops reading.",
+          "She is tired, but she still reads for fifteen minutes.",
+          "She only reads on weekends."
+        ],
+        "answer": 1,
+        "evidence": "After work, she is tired, but she still reads for fifteen minutes.",
+        "explanation": "but 表示转折：虽然累，她仍然读书十五分钟。"
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "title": "The Little Library",
+    "level": 2,
+    "minutes": 20,
+    "source": "应用内置原创短练（补充讲解，非资料原文）。",
+    "paragraphs": [
+      "Next to my home, there is a small library. It is open from Tuesday to Sunday. It closes on Mondays.",
+      "At first, I only borrowed picture books. The words were short and easy. Now I read simple stories. I still use a dictionary when I meet a new word.",
+      "The library is small, but it is important to me. It gives me a quiet place to learn."
+    ],
+    "glossary": [
+      {
+        "word": "library",
+        "meaning": "图书馆"
+      },
+      {
+        "word": "borrow",
+        "meaning": "借入"
+      },
+      {
+        "word": "picture book",
+        "meaning": "图画书"
+      },
+      {
+        "word": "dictionary",
+        "meaning": "词典"
+      },
+      {
+        "word": "quiet",
+        "meaning": "安静的"
+      }
+    ],
+    "sentences": [
+      {
+        "en": "It is open from Tuesday to Sunday.",
+        "breakdown": "It（主语）＋is open（开放）＋from Tuesday to Sunday（从周二到周日）",
+        "zh": "它从周二开放到周日。",
+        "grammar_note": "be 动词 is 后接形容词 open，说明现在的状态“开放”；from Tuesday to Sunday 表示“从周二到周日”，星期名称首字母大写。",
+        "grammar_refs": [
+          "g01",
+          "g08"
+        ],
+        "local_grammar_complete": false
+      },
+      {
+        "en": "I still use a dictionary when I meet a new word.",
+        "breakdown": "I still use a dictionary（我仍然用词典）＋when I meet a new word（当我遇到生词时）",
+        "zh": "遇到生词时，我仍然会查词典。",
+        "grammar_note": "主句是 I still use a dictionary；when 引导时间状语从句“当我遇到生词时”。when 从句里也要有主语 I 和谓语 meet，不能只写一个短语。",
+        "grammar_refs": [
+          "g02",
+          "g03"
+        ],
+        "local_grammar_complete": false
+      },
+      {
+        "en": "It gives me a quiet place to learn.",
+        "breakdown": "It（它）＋gives（给）＋me（我）＋a quiet place（一个安静的地方）＋to learn（用来学习）",
+        "zh": "它给我一个安静的学习地方。",
+        "grammar_note": "give 后来可以接双宾语：gives（给）+ me（给我，间接宾语）+ a quiet place（一个安静的地方，直接宾语）。to learn 是动词不定式，说明这个 place 的用途“用来学习”。",
+        "grammar_refs": [
+          "g02"
+        ],
+        "local_grammar_complete": false
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When is the library closed?",
+        "options": [
+          "On Tuesdays.",
+          "On Mondays.",
+          "On Sundays."
+        ],
+        "answer": 1,
+        "evidence": "It closes on Mondays.",
+        "explanation": "close 是“关闭”，on Mondays 表示每周一。开放时间是 Tuesday to Sunday。"
+      },
+      {
+        "prompt": "What does the writer do when meeting a new word?",
+        "options": [
+          "Guesses and never checks.",
+          "Uses a dictionary.",
+          "Stops reading every time."
+        ],
+        "answer": 1,
+        "evidence": "I still use a dictionary when I meet a new word.",
+        "explanation": "when 引导“当……时”，主句动作是用词典。"
+      },
+      {
+        "prompt": "Why is the library important to the writer?",
+        "options": [
+          "It is very big.",
+          "It sells picture books.",
+          "It gives the writer a quiet place to learn."
+        ],
+        "answer": 2,
+        "evidence": "It gives me a quiet place to learn.",
+        "explanation": "最后一句直接说明原因；small 与 big 相反，文中没说卖书。"
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "title": "A Healthy Habit",
+    "level": 2,
+    "minutes": 20,
+    "source": "应用内置原创短练（补充讲解，非资料原文）。",
+    "paragraphs": [
+      "Many people want to be healthy, but they think they need to change everything at once. A better way is to start with one small habit.",
+      "For example, you can walk for ten minutes after lunch. You can also go to bed fifteen minutes earlier. These actions seem small, but they are easy to repeat.",
+      "After a few weeks, you may feel more awake. Then you can add another habit. Health is built by choices you can keep, not by one perfect plan."
+    ],
+    "glossary": [
+      {
+        "word": "at once",
+        "meaning": "同时；一下子"
+      },
+      {
+        "word": "for example",
+        "meaning": "例如"
+      },
+      {
+        "word": "repeat",
+        "meaning": "重复"
+      },
+      {
+        "word": "awake",
+        "meaning": "清醒的；有精神的"
+      },
+      {
+        "word": "choice",
+        "meaning": "选择"
+      }
+    ],
+    "sentences": [
+      {
+        "en": "They think they need to change everything at once.",
+        "breakdown": "They think（他们以为）＋they need to change everything（自己需要改变一切）＋at once（一下子）",
+        "zh": "他们以为需要一下子改变所有事情。",
+        "grammar_note": "think 后省略了引导词 that，接一个宾语从句 they need to change everything；need to do 表示“需要做”。at once 是固定短语“一下子；同时”。",
+        "grammar_refs": [
+          "g02",
+          "g03"
+        ],
+        "local_grammar_complete": false
+      },
+      {
+        "en": "These actions seem small, but they are easy to repeat.",
+        "breakdown": "These actions seem small（这些行动看起来小）＋but（但是）＋they are easy to repeat（它们容易重复）",
+        "zh": "这些行动看似很小，但容易坚持重复。",
+        "grammar_note": "but 连接两个分句：seem 是连系动词，后接形容词 small；be easy to do 表示“做某事很容易”，这里的 to repeat 用不定式。",
+        "grammar_refs": [
+          "g02",
+          "g10"
+        ],
+        "local_grammar_complete": false
+      },
+      {
+        "en": "Health is built by choices you can keep.",
+        "breakdown": "Health is built（健康被建立）＋by choices（通过选择）＋you can keep（你能坚持的）",
+        "zh": "健康来自你能够坚持的选择。",
+        "grammar_note": "Health 是单数主语，is built 是一般现在时的被动语态“被建立；来自”。by 引出方式或执行者；choices you can keep 是省略了关系词 that/which 的定语从句，修饰 choices。",
+        "grammar_refs": [
+          "g02"
+        ],
+        "local_grammar_complete": false
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the main idea of the text?",
+        "options": [
+          "We should change everything in one day.",
+          "One small, repeatable habit is a good start.",
+          "Only athletes can be healthy."
+        ],
+        "answer": 1,
+        "evidence": "A better way is to start with one small habit.",
+        "explanation": "第一段先否定“一下子改变全部”，再提出“从一个小习惯开始”，后文都在支持这个观点。"
+      },
+      {
+        "prompt": "Which is mentioned as an example of a small habit?",
+        "options": [
+          "Walking for ten minutes after lunch.",
+          "Sleeping all afternoon.",
+          "Eating no lunch."
+        ],
+        "answer": 0,
+        "evidence": "For example, you can walk for ten minutes after lunch.",
+        "explanation": "for example 后直接举了午饭后走十分钟的例子。"
+      },
+      {
+        "prompt": "What may happen after a few weeks?",
+        "options": [
+          "You may feel more awake.",
+          "You will never need to sleep.",
+          "You will have a perfect plan."
+        ],
+        "answer": 0,
+        "evidence": "After a few weeks, you may feel more awake.",
+        "explanation": "原文说 may feel more awake（可能更有精神），不是保证，也不是永不睡觉。"
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "title": "Small Steps",
+    "level": 3,
+    "minutes": 25,
+    "source": "应用内置原创短练（补充讲解，非资料原文）。",
+    "paragraphs": [
+      "Last year, I decided to learn English again. I had tried before, but I often stopped after a few days. This time, I did not make a big plan. I only read three short sentences every night.",
+      "At first, I could not understand every word. I marked the new words and looked them up later. Slowly, I began to see the same words again. I also learned to find the subject and verb before I translated a long sentence.",
+      "Two months later, I still make mistakes. However, I am no longer afraid of an English page. Small steps did not make me an expert, but they helped me begin."
+    ],
+    "glossary": [
+      {
+        "word": "decide to",
+        "meaning": "决定做"
+      },
+      {
+        "word": "mark",
+        "meaning": "标记"
+      },
+      {
+        "word": "look up",
+        "meaning": "查阅"
+      },
+      {
+        "word": "subject",
+        "meaning": "主语"
+      },
+      {
+        "word": "verb",
+        "meaning": "动词"
+      },
+      {
+        "word": "however",
+        "meaning": "然而"
+      },
+      {
+        "word": "expert",
+        "meaning": "专家"
+      }
+    ],
+    "sentences": [
+      {
+        "en": "I had tried before, but I often stopped after a few days.",
+        "breakdown": "I had tried before（我以前尝试过）＋but（但是）＋I often stopped（我经常停下来）＋after a few days（几天之后）",
+        "zh": "我以前试过，但常常几天后就停下来。",
+        "grammar_note": "had tried 表示“在过去某个时间之前已经尝试过”，是过去完成时；stopped 是一般过去时。but 表示转折，after a few days 表示“几天之后”。",
+        "grammar_refs": [
+          "g07",
+          "g10"
+        ],
+        "local_grammar_complete": false
+      },
+      {
+        "en": "I also learned to find the subject and verb before I translated a long sentence.",
+        "breakdown": "I learned to find the subject and verb（我学会先找主语和动词）＋before I translated a long sentence（在我翻译长句之前）",
+        "zh": "我还学会在翻译长句前先找主语和动词。",
+        "grammar_note": "learned to find 是 learn to do“学会做”；the subject and verb 作 find 的宾语。before 引导时间状语从句，translated 用一般过去时，和主句的过去时间一致。",
+        "grammar_refs": [
+          "g02",
+          "g07"
+        ],
+        "local_grammar_complete": false
+      },
+      {
+        "en": "Small steps did not make me an expert, but they helped me begin.",
+        "breakdown": "Small steps did not make me an expert（小步走没有使我成为专家）＋but（但）＋they helped me begin（它们帮助我开始）",
+        "zh": "小步前进没有让我变成专家，但帮我迈出了开始的一步。",
+        "grammar_note": "did not make 是实义动词 make 的一般过去时否定，后面的 me 是宾语，an expert 是宾语补足语“使我成为专家”。help sb (to) do 表示“帮助某人做”，begin 用动词原形。",
+        "grammar_refs": [
+          "g02",
+          "g07"
+        ],
+        "local_grammar_complete": false
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did the writer often stop before?",
+        "options": [
+          "Because the writer did not want to learn.",
+          "Because the writer often stopped after a few days.",
+          "Because the writer was already an expert."
+        ],
+        "answer": 1,
+        "evidence": "I had tried before, but I often stopped after a few days.",
+        "explanation": "原文直接说以前常常几天后停下；没有说不想学。问 why 时，要区分文中明说的原因和自己的推测。"
+      },
+      {
+        "prompt": "What did the writer do first when meeting a long sentence later?",
+        "options": [
+          "Translated every word immediately.",
+          "Found the subject and verb.",
+          "Asked an expert to translate it."
+        ],
+        "answer": 1,
+        "evidence": "I also learned to find the subject and verb before I translated a long sentence.",
+        "explanation": "before 表示“在……之前”。主干是 learned to find the subject and verb；翻译长句前，先找主语和动词。"
+      },
+      {
+        "prompt": "What is the writer's attitude at the end?",
+        "options": [
+          "The writer still makes mistakes but is no longer afraid of English.",
+          "The writer believes small steps made him or her an expert.",
+          "The writer has given up because mistakes are shameful."
+        ],
+        "answer": 0,
+        "evidence": "Two months later, I still make mistakes. However, I am no longer afraid of an English page.",
+        "explanation": "However 转折后说不再害怕；最后一句明确说 small steps did not make me an expert，所以不要选“已成为专家”。"
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "title": "The Power of Asking",
+    "level": 3,
+    "minutes": 25,
+    "source": "应用内置原创短练（补充讲解，非资料原文）。",
+    "paragraphs": [
+      "At work, Mei used to spend hours on a problem alone. She was afraid that asking a question would make her look weak. One day, her manager noticed her delay and asked what had happened.",
+      "Mei explained the problem clearly. Her manager showed her a report she had not seen and introduced her to a colleague who knew the system well. The job was finished before lunch.",
+      "From that day, Mei changed one habit. She now spends twenty minutes trying first, then asks a specific question: “I tried these two steps. Could you tell me what I should check next?” Asking did not replace her effort. It helped her use the right help at the right time."
+    ],
+    "glossary": [
+      {
+        "word": "used to",
+        "meaning": "过去常常"
+      },
+      {
+        "word": "manager",
+        "meaning": "经理"
+      },
+      {
+        "word": "delay",
+        "meaning": "延误；耽搁"
+      },
+      {
+        "word": "explain",
+        "meaning": "解释"
+      },
+      {
+        "word": "colleague",
+        "meaning": "同事"
+      },
+      {
+        "word": "specific",
+        "meaning": "具体的"
+      },
+      {
+        "word": "replace",
+        "meaning": "取代"
+      }
+    ],
+    "sentences": [
+      {
+        "en": "She was afraid that asking a question would make her look weak.",
+        "breakdown": "She was afraid（她担心）＋that asking a question would make her look weak（提问会使她显得能力弱）",
+        "zh": "她担心问问题会让自己显得很弱。",
+        "grammar_note": "She was afraid 是主句；that 引导宾语从句，说明担心什么。从句里 asking a question 是动名词短语作主语，谓语是 would make；make sb do 用不带 to 的不定式，所以是 look weak。",
+        "grammar_refs": [
+          "g02"
+        ],
+        "local_grammar_complete": false
+      },
+      {
+        "en": "Her manager introduced her to a colleague who knew the system well.",
+        "breakdown": "Her manager introduced her to a colleague（她的经理把她介绍给一位同事）＋who knew the system well（这位同事很了解该系统）",
+        "zh": "经理把她介绍给一位很了解这个系统的同事。",
+        "grammar_note": "introduce sb to sb 是固定搭配“把某人介绍给某人”；who 引导定语从句修饰 a colleague，who 在从句中作主语，knew 是过去式，说明“那位同事了解系统”。",
+        "grammar_refs": [
+          "g02",
+          "g07"
+        ],
+        "local_grammar_complete": false
+      },
+      {
+        "en": "It helped her use the right help at the right time.",
+        "breakdown": "It（求助这件事）＋helped her（帮助她）＋use the right help（用上合适的帮助）＋at the right time（在合适的时候）",
+        "zh": "它帮她及时找到了合适的帮助。",
+        "grammar_note": "help sb (to) do 表示“帮助某人做某事”，所以 use 是原形；the right help 和 at the right time 都是“名词前加修饰语”的结构，这里分别表示“合适的帮助”和“合适的时间”。",
+        "grammar_refs": [
+          "g02"
+        ],
+        "local_grammar_complete": false
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did Mei used to spend hours on a problem alone?",
+        "options": [
+          "She enjoyed working alone more than with others.",
+          "She was afraid that asking would make her look weak.",
+          "Her manager told her not to ask questions."
+        ],
+        "answer": 1,
+        "evidence": "She was afraid that asking a question would make her look weak.",
+        "explanation": "第二句 she was afraid that... 说明她独自耗时的原因；没有说经理禁止提问。"
+      },
+      {
+        "prompt": "What did the manager do to help?",
+        "options": [
+          "Finished the whole job alone.",
+          "Showed a report and introduced a knowledgeable colleague.",
+          "Told Mei to work longer hours."
+        ],
+        "answer": 1,
+        "evidence": "Her manager showed her a report she had not seen and introduced her to a colleague who knew the system well.",
+        "explanation": "经理不只是给建议，还展示了报告并介绍熟悉系统的同事。"
+      },
+      {
+        "prompt": "What is Mei's new habit?",
+        "options": [
+          "She asks for help before trying anything.",
+          "She tries first for a while, then asks a specific question.",
+          "She never asks questions."
+        ],
+        "answer": 1,
+        "evidence": "She now spends twenty minutes trying first, then asks a specific question.",
+        "explanation": "她的习惯不是立刻问，也不是不问，而是先尝试二十分钟，再带着具体问题求助。"
+      },
+      {
+        "prompt": "What is the main message of the last paragraph?",
+        "options": [
+          "Asking for help can be useful when combined with one's own effort.",
+          "Asking for help replaces the need to try.",
+          "Managers should finish all difficult work."
+        ],
+        "answer": 0,
+        "evidence": "Asking did not replace her effort. It helped her use the right help at the right time.",
+        "explanation": "最后两句强调：提问没有代替自己的努力，而是让帮助更有效。"
+      }
+    ]
+  }
+]

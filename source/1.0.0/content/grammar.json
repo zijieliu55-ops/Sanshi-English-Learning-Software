@@ -1,0 +1,222 @@
+[
+  {
+    "id": "g01", "title": "be 动词：am / is / are", "level": 1, "minutes": 20,
+    "source": "补充讲解；《英语语法新思维》初级册 PDF 第350页“动词分类（一）”起可查阅。讲解与例句为自行编写，不是原文摘录。",
+    "review": {"prompt": "He ___ my friend.", "options": ["am", "is", "are"], "answer": 1, "explanation": "he 搭配 is。先想主语是谁，再选 be 动词。"},
+    "explain": [
+      "be 动词常表示“是”或“在”。一般现在时里，I 用 am；he、she、it 和单数名词用 is；you、we、they 和复数名词用 are。",
+      "句子骨架：主语 + be 动词 + 其他内容。I am a doctor.＝我是一名医生。",
+      "先找主语，再决定 am / is / are；不要只看空格离哪个名词最近。"
+    ],
+    "examples": [
+      {"en": "I am a student.", "zh": "我是一名学生。"},
+      {"en": "He is a doctor.", "zh": "他是一名医生。"},
+      {"en": "They are my friends.", "zh": "他们是我的朋友。"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "She ___ a teacher.", "options": ["am", "is", "are"], "answer": 1, "explanation": "主语 she 是第三人称单数，搭配 is。"},
+      {"kind": "fill", "prompt": "We ___ good friends. 填一个 be 动词。", "accepted": ["are"], "display_answer": "are", "explanation": "we 后使用 are。"},
+      {"kind": "correct", "prompt": "改错：I is ready.", "accepted": ["i am ready"], "display_answer": "I am ready.", "explanation": "I 后面的 be 动词要用 am，不用 is。"}
+    ]
+  },
+  {
+    "id": "g02", "title": "英文句子的骨架：主谓宾", "level": 1, "minutes": 20,
+    "source": "参考方向：《英语语法新思维》初级册 PDF 第372页“英语的五种基本句型”（章节起点已核对）。本课为补充讲解。",
+    "review": {"prompt": "They ___ at home.", "options": ["am", "is", "are"], "answer": 2, "explanation": "they 后使用 are。"},
+    "explain": [
+      "很多动作句可以看成“谁 + 做什么 + 对谁/什么做”。这叫主谓宾结构：主语是动作发出者，谓语是动作，宾语承受动作。",
+      "I read books.：I 是主语，read 是谓语，books 是宾语。She likes music.：She 不是 I，所以 like 要变成 likes。",
+      "不是每个句子都有宾语。I get up at six. 中 get up 已经表达完整动作，at six 只说明时间。"
+    ],
+    "examples": [
+      {"en": "I read books at night.", "zh": "我在晚上读书。"},
+      {"en": "She likes music.", "zh": "她喜欢音乐。"},
+      {"en": "We study English together.", "zh": "我们一起学英语。"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "“她喝茶。”用下列哪个句子表达？", "options": ["She drinks tea.", "She drink tea.", "Tea drinks she."], "answer": 0, "explanation": "she 是第三人称单数，drink 要加 s；英语肯定句用陈述语序。"},
+      {"kind": "fill", "prompt": "My brother ___ (like) music.", "accepted": ["likes"], "display_answer": "likes", "explanation": "my brother 指一个男性，相当于第三人称单数，like 加 s。"},
+      {"kind": "correct", "prompt": "改错：I reads a book.", "accepted": ["i read a book"], "display_answer": "I read a book.", "explanation": "主语 I 后面用动词原形 read，不加 -s。"}
+    ]
+  },
+  {
+    "id": "g03", "title": "一般现在时与第三人称单数", "level": 1, "minutes": 20,
+    "source": "参考方向：《英语语法新思维》初级册 PDF 第396页“英文时态（一）：一般时态”（章节起点已核对）。本课为补充讲解。",
+    "review": {"prompt": "My sister ___ a doctor.", "options": ["am", "is", "are"], "answer": 1, "explanation": "my sister 是第三人称单数，用 is。"},
+    "explain": [
+      "一般现在时常用来说习惯、经常发生的事或一直成立的事实。比如 every day、usually、always 出现的句子。",
+      "主语是 he、she、it 或一个单数的人/物时，实义动词通常加 -s：works、reads；以 s、x、ch、sh、o 结尾的常加 -es：goes、teaches。",
+      "study 这类“辅音字母 + y”结尾的词，先变 y 为 i 再加 -es：studies。I、you、we、they 后面的动词用原形。"
+    ],
+    "examples": [
+      {"en": "I study English every day.", "zh": "我每天学习英语。"},
+      {"en": "She studies English every day.", "zh": "她每天学习英语。"},
+      {"en": "He starts work at eight.", "zh": "他八点开始工作。"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "He ___ Chinese every day.", "options": ["study", "studies", "studying"], "answer": 1, "explanation": "主语 he 后，study 变 studies。"},
+      {"kind": "fill", "prompt": "The shop ___ (open) at ten on Mondays.", "accepted": ["opens"], "display_answer": "opens", "explanation": "the shop 是单数，open 加 s。"},
+      {"kind": "correct", "prompt": "改错：My friend write stories.", "accepted": ["my friend writes stories"], "display_answer": "My friend writes stories.", "explanation": "my friend 是单数第三人称，write 去掉 e 后加 s：writes。"}
+    ]
+  },
+  {
+    "id": "g04", "title": "名词单复数与 a / an", "level": 1, "minutes": 20,
+    "source": "参考方向：《英语语法新思维》初级册 PDF 第43页“名词”（章节起点已核对）。本课为补充讲解。",
+    "review": {"prompt": "She ___ (go) to work at eight.", "options": ["go", "goes", "going"], "answer": 1, "explanation": "she 后一般现在时用 goes。"},
+    "explain": [
+      "表示一个人或一样东西时用单数；两个或更多时用复数。可数名词的复数通常加 -s：friend → friends。",
+      "有些词有特殊变化：book → books，bus → buses，child → children，man → men。先掌握最常用的 -s 和 -es。",
+      "单数可数名词前常用 a 或 an：a book、a student；后接的词以元音音素开头时常用 an：an hour、an apple。这里看的是读音，不只是字母。"
+    ],
+    "examples": [
+      {"en": "I have a book.", "zh": "我有一本书。"},
+      {"en": "I have two books.", "zh": "我有两本书。"},
+      {"en": "She is an English teacher.", "zh": "她是一名英语老师。"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "I have three ___.", "options": ["book", "books", "a books"], "answer": 1, "explanation": "three 后面用可数名词复数 books。"},
+      {"kind": "fill", "prompt": "This is ___ apple. 填 a 或 an。", "accepted": ["an"], "display_answer": "an", "explanation": "apple 以元音音素开头，单数前用 an。"},
+      {"kind": "choice", "prompt": "She drinks a lot of ___.", "options": ["waters", "water", "a water"], "answer": 1, "explanation": "water 作“水”讲时通常不可数，不直接加 -s。"}
+    ]
+  },
+  {
+    "id": "g05", "title": "一般现在时的否定与疑问", "level": 2, "minutes": 20,
+    "source": "参考方向：《英语语法新思维》初级册 PDF 第396页“英文时态（一）：一般时态”。本课为补充讲解。",
+    "review": {"prompt": "My friend ___ English every day.", "options": ["study", "studies", "studying"], "answer": 1, "explanation": "my friend 是单数第三人称，用 studies。"},
+    "explain": [
+      "有 be 动词的句子，把 be 动词提前就是一般疑问句：She is a doctor. → Is she a doctor?",
+      "有实义动词的句子，需要借用助动词 do。主语是 he/she/it 时用 does，而且后面的动词要回到原形：She likes music. → Does she like music?",
+      "否定句也一样：don't + 动词原形；第三人称单数用 doesn't + 动词原形。She doesn't like coffee. 不能说 She doesn't likes coffee."
+    ],
+    "examples": [
+      {"en": "Do you study English?", "zh": "你学英语吗？"},
+      {"en": "She doesn't work on Sundays.", "zh": "她周日不工作。"},
+      {"en": "Does he live here?", "zh": "他住在这里吗？"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "___ she like music?", "options": ["Do", "Does", "Is"], "answer": 1, "explanation": "实义动词 like，主语 she 是第三人称单数，疑问句用 Does。"},
+      {"kind": "correct", "prompt": "改错：He doesn't likes tea.", "accepted": ["he doesnt like tea", "he does not like tea"], "display_answer": "He doesn't like tea.", "explanation": "doesn't 已经表示第三人称单数，后面的实义动词用原形 like。"},
+      {"kind": "fill", "prompt": "___ you a student? 填一个 be 动词。", "accepted": ["are"], "display_answer": "Are", "explanation": "you 搭配 are，疑问句把 Are 放句首。"}
+    ]
+  },
+  {
+    "id": "g06", "title": "现在进行时：正在做", "level": 2, "minutes": 25,
+    "source": "参考方向：《英语语法新思维》初级册 PDF 第513页“英文时态（二）：进行时态”（章节起点已核对）。本课为补充讲解。",
+    "review": {"prompt": "___ he work here?", "options": ["Do", "Does", "Is"], "answer": 1, "explanation": "work 是实义动词，he 的疑问句用 Does。"},
+    "explain": [
+      "现在进行时表示说话时正在发生，或眼下这一段时间正在做的动作。结构是 be 动词 + 动词的 -ing 形式：I am reading.",
+      "动词加 -ing：一般直接加 reading；以不发音 e 结尾去 e 加 -ing：write → writing，take → taking；重读闭音节常双写末尾字母：run → running。",
+      "先根据主语选对 am/is/are，再把动作变成 -ing。不要漏掉 be 动词写成 I reading。"
+    ],
+    "examples": [
+      {"en": "I am listening to English.", "zh": "我正在听英语。"},
+      {"en": "She is taking a photo.", "zh": "她正在拍一张照片。"},
+      {"en": "They are studying now.", "zh": "他们现在正在学习。"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "Look! He ___ a book.", "options": ["reads", "is reading", "read"], "answer": 1, "explanation": "Look! 提示眼下正在发生，用 is reading。"},
+      {"kind": "fill", "prompt": "I am ___ (write) a sentence.", "accepted": ["writing"], "display_answer": "writing", "explanation": "write 去掉不发音的 e 再加 -ing。"},
+      {"kind": "correct", "prompt": "改错：She is takeing a photo.", "accepted": ["she is taking a photo"], "display_answer": "She is taking a photo.", "explanation": "take 去 e 加 -ing，答案是 taking，不是 takeing。"}
+    ]
+  },
+  {
+    "id": "g07", "title": "一般过去时：说说已经发生的事", "level": 2, "minutes": 20,
+    "source": "补充讲解（非资料原文）；现有索引未核对到对应页码，因此不标具体页码。",
+    "review": {"prompt": "She is ___ (take) a photo now.", "options": ["take", "taking", "took"], "answer": 1, "explanation": "is 后接 -ing，take 变 taking。"},
+    "explain": [
+      "一般过去时表示过去某个时间发生并结束的动作或状态。规则动词通常在词尾加 -ed：work → worked，start → started。",
+      "许多常用动词是不规则变化：go → went，get → got，have → had，read → read（拼写相同，读音不同）。需要逐个小量积累。",
+      "一般过去时本身不区分主语是 I 还是 he，动词形式相同。否定和疑问通常借 did，后面的动词回到原形：Did you go? I didn't go."
+    ],
+    "examples": [
+      {"en": "I finished work at five yesterday.", "zh": "我昨天五点下班。"},
+      {"en": "She went to the shop.", "zh": "她去了商店。"},
+      {"en": "Did you read last night?", "zh": "你昨晚读书了吗？"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "I ___ a film last night.", "options": ["watch", "watched", "watching"], "answer": 1, "explanation": "last night 指过去，watch 用过去式 watched。"},
+      {"kind": "fill", "prompt": "She ___ (go) home after work.", "accepted": ["went"], "display_answer": "went", "explanation": "描述过去发生的事，go 过去式是 went。"},
+      {"kind": "correct", "prompt": "改错：Did you went there?", "accepted": ["did you go there"], "display_answer": "Did you go there?", "explanation": "did 已经标明过去，后面的实义动词用原形 go。"}
+    ]
+  },
+  {
+    "id": "g08", "title": "时间介词：at / on / in", "level": 1, "minutes": 20,
+    "source": "补充讲解（非资料原文）；《赖世雄经典英语语法（新版）》等书可后续按目录查阅，本课不编造页码。",
+    "review": {"prompt": "Did she ___ (go) home early?", "options": ["go", "went", "goes"], "answer": 0, "explanation": "Did 后实义动词用原形。"},
+    "explain": [
+      "钟点前常用 at：at six、at half past seven。具体某一天前常用 on：on Monday、on my birthday。",
+      "一天中的早、中、晚和较长的时间段常用 in：in the morning、in 2026。night 常直接说 at night。",
+      "不要按中文直译。“在七点半”是 at half past seven，不是 in；说“在周日”是 on Sunday。"
+    ],
+    "examples": [
+      {"en": "I get up at six.", "zh": "我六点起床。"},
+      {"en": "The shop opens at ten on Mondays.", "zh": "这家商店每周一十点开门。"},
+      {"en": "I read in the evening.", "zh": "我在晚上读书。"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "I start work ___ eight.", "options": ["at", "on", "in"], "answer": 0, "explanation": "eight 是钟点，用 at。"},
+      {"kind": "choice", "prompt": "The library opens ___ Monday.", "options": ["at", "on", "in"], "answer": 1, "explanation": "具体星期几用 on。"},
+      {"kind": "correct", "prompt": "改错：I go to work in half past seven.", "accepted": ["i go to work at half past seven"], "display_answer": "I go to work at half past seven.", "explanation": "half past seven 是钟点，用 at；in 放在月份、季节、年份等较长时间前。"}
+    ]
+  },
+  {
+    "id": "g09", "title": "情态动词：can / must / should", "level": 2, "minutes": 20,
+    "source": "补充讲解（非资料原文）；现有索引未核对到对应页码，不标具体页码。",
+    "review": {"prompt": "I read ___ the evening.", "options": ["at", "on", "in"], "answer": 2, "explanation": "in the evening 是固定表达。"},
+    "explain": [
+      "情态动词放在实义动词前，帮助表达“能、必须、应该”等态度。常见的有 can（能／会、可以）、must（必须）、should（应该）。",
+      "情态动词后一律接动词原形，而且不随主语加 -s：She can swim. He should rest. 不能说 She cans swim.",
+      "否定直接加 not：cannot（常缩写 can't）、mustn't（禁止）、shouldn't（不应该）。"
+    ],
+    "examples": [
+      {"en": "I can read short stories.", "zh": "我能读短故事。"},
+      {"en": "You should review your mistakes.", "zh": "你应该复习错题。"},
+      {"en": "We must finish it today.", "zh": "我们必须今天完成它。"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "She can ___ English.", "options": ["speaks", "speak", "speaking"], "answer": 1, "explanation": "can 后接动词原形 speak。"},
+      {"kind": "correct", "prompt": "改错：You should to review every day.", "accepted": ["you should review every day"], "display_answer": "You should review every day.", "explanation": "should 后直接接动词原形，不加 to。"},
+      {"kind": "fill", "prompt": "I ___ swim. 表示“我会游泳”，填一个情态动词。", "accepted": ["can"], "display_answer": "can", "explanation": "表示能力“能／会”，用 can。"}
+    ]
+  },
+  {
+    "id": "g10", "title": "用 and / but / because / so 连接句子", "level": 2, "minutes": 20,
+    "source": "补充讲解（非资料原文）；《赖世雄经典英语语法（新版）》目录可见第二章“两句的连接方法”，可后续按需查阅。",
+    "review": {"prompt": "He should ___ (rest) after work.", "options": ["rest", "rests", "resting"], "answer": 0, "explanation": "should 后接动词原形。"},
+    "explain": [
+      "and 连接同类或顺承的信息：I get up early and read for ten minutes. but 表示转折：The lesson is short, but it is useful.",
+      "because 引出原因：I read every day because I want to improve. so 引出结果：I want to improve, so I read every day.",
+      "中文常把“因为……所以……”连用，但英语通常 because 和 so 只选一个来连接同一对分句。先保证两个小句各有主语和谓语。"
+    ],
+    "examples": [
+      {"en": "I like English, but it is not always easy.", "zh": "我喜欢英语，但它并不总是容易。"},
+      {"en": "I review every day because I forget quickly.", "zh": "我每天复习，因为我忘得快。"},
+      {"en": "The book is interesting, so I read it at night.", "zh": "这本书很有趣，所以我晚上读它。"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "I want to improve, ___ I practice every day.", "options": ["but", "so", "because"], "answer": 1, "explanation": "后半句是结果，用 so 连接。"},
+      {"kind": "choice", "prompt": "He is busy, ___ he still reads for ten minutes.", "options": ["and", "but", "so"], "answer": 1, "explanation": "忙碌和仍然阅读形成转折，用 but。"},
+      {"kind": "correct", "prompt": "改错：Because I was tired, so I stopped reading.", "accepted": ["because i was tired i stopped reading", "i stopped reading because i was tired"], "display_answer": "Because I was tired, I stopped reading. / I stopped reading because I was tired.", "explanation": "英语中 because 和 so 不同时连接同一对分句；删去其中一个。"}
+    ]
+  },
+  {
+    "id": "g11", "title": "like taking：把正在做的动作放在 like 后面", "level": 1, "minutes": 15,
+    "source": "补充讲解（非资料原文）；根据学习者在写作中出现的“I like take photo”错误编写，不虚构资料原句。",
+    "review": {"prompt": "I am busy, ___ I still read at night.", "options": ["so", "but", "because"], "answer": 1, "explanation": "busy 和 still read 形成转折，用 but。"},
+    "explain": [
+      "表达“喜欢做某事”常用 like + 动词的 -ing 形式：I like reading. 表示长期兴趣，也可以用 like to read，但初学者先把一个稳妥结构用熟。",
+      "take 以不发音的 e 结尾，变成 -ing 时去 e 加 ing：take → taking。photo 表示泛指时常说 take photos。",
+      "所以“我喜欢拍照”可以写：I like taking photos. 如果已经说出动作对象，结构仍是 like + 动作-ing。"
+    ],
+    "examples": [
+      {"en": "I like reading at night.", "zh": "我喜欢在晚上阅读。"},
+      {"en": "She likes taking photos.", "zh": "她喜欢拍照。"},
+      {"en": "We like learning English together.", "zh": "我们喜欢一起学英语。"}
+    ],
+    "exercises": [
+      {"kind": "choice", "prompt": "I like ___ books.", "options": ["read", "reading", "reads"], "answer": 1, "explanation": "like 后接动作时可用 -ing：reading。"},
+      {"kind": "fill", "prompt": "I like ___ (take) photos after work.", "accepted": ["taking"], "display_answer": "taking", "explanation": "take 去 e 加 ing，得到 taking。"},
+      {"kind": "correct", "prompt": "改错：She likes read at night.", "accepted": ["she likes reading at night"], "display_answer": "She likes reading at night.", "explanation": "likes 后接动作时用 -ing，read 直接加 ing：reading。"}
+    ]
+  }
+]

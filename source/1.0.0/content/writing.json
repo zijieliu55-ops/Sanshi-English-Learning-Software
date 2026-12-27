@@ -1,0 +1,54 @@
+[
+  {
+    "id": "w1", "title": "仿写：My Morning", "level": 1, "minutes": 25, "kind": "imitate",
+    "source": "应用内置原创仿写任务（补充练习，非资料原文）。",
+    "prompt": "仿照例句，用 I 写 2–4 个简单句，介绍你的早晨。先求句子完整，不追求复杂。",
+    "scenario": "例句：I get up at six. I have breakfast at home. I go to work at eight.\n请换成你自己的真实时间和地点。",
+    "frames": ["I get up at ___.", "I have breakfast at ___.", "I go to work / school at ___.", "Then I ___."],
+    "checklist": ["每句都有主语 I 和动词。", "钟点前用 at。", "每句首字母大写，结尾有标点。"],
+    "min_words": 18, "max_words": 45,
+    "keyword_groups": [{"label": "起床或早起", "terms": ["get up","wake up"]}, {"label": "至少一个具体钟点", "terms": [" at "]}, {"label": "早晨活动", "terms": ["breakfast","work","school","brush","read"]}],
+    "connectors": [],
+    "sample": "I get up at six thirty. I have breakfast at home. Then I go to work at eight. I like my morning because it is quiet.",
+    "sample_zh": "我六点半起床。我在家吃早餐。然后我八点去上班。我喜欢我的早晨，因为它很安静。"
+  },
+  {
+    "id": "w2", "title": "短文：My Workday", "level": 2, "minutes": 25, "kind": "short",
+    "source": "应用内置原创短文任务（补充练习，非资料原文）。",
+    "prompt": "写一段 40–60 词的短文，介绍你的一个工作日。用 first、then、after 等词让先后顺序清楚。",
+    "scenario": "可以写：几点起床、怎么去上班、几点开始工作、下班后做一件什么事。只写你熟悉、有把握表达的内容。",
+    "frames": ["My workday starts at ___.", "First, I ___.", "Then I ___.", "After work, I ___.", "I usually go to bed at ___."],
+    "checklist": ["60 词左右，不必逐词对应范文。", "用 2–3 个顺序连接词。", "第三人称或第一人称要保持一致；写自己通常用 I。"],
+    "min_words": 40, "max_words": 65,
+    "keyword_groups": [{"label": "写到自己", "terms": ["i "]}, {"label": "有时间或顺序", "terms": [" at ","first","then","after"]}, {"label": "写到工作或上班", "terms": ["work","job","office"]}],
+    "connectors": ["first", "then", "after", "before", "and", "but", "so", "because"],
+    "sample": "My workday starts at eight. First, I get up at six thirty and have breakfast at home. Then I go to work by bus. I start work at eight and have a short break at noon. After work, I buy food and read for twenty minutes. I usually go to bed at ten.",
+    "sample_zh": "我的工作日八点开始。首先，我六点半起床并在家吃早餐。然后我乘公交车去上班。我八点开始工作，中午短暂休息。下班后，我买食物并读二十分钟书。我通常十点睡觉。"
+  },
+  {
+    "id": "w3", "title": "短文：A Healthy Habit", "level": 2, "minutes": 25, "kind": "short",
+    "source": "应用内置原创短文任务（补充练习，非资料原文）。",
+    "prompt": "写一段 50–70 词的短文，介绍一个你想坚持的健康习惯：它是什么、你何时做、为什么有帮助。",
+    "scenario": "可以从早睡、散步、喝水、少吃夜宵等简单内容里选一个。重点是把一个习惯说清楚，不是列很多个习惯。",
+    "frames": ["A healthy habit I want to keep is ___.", "I do it ___.", "It is helpful because ___.", "I feel ___ after I do it."],
+    "checklist": ["用 because 或 so 说明原因或结果。", "habit、healthy 等关键词拼写正确。", "不要同时写 because 和 so 连接同一对分句。"],
+    "min_words": 50, "max_words": 75,
+    "keyword_groups": [{"label": "健康习惯", "terms": ["habit","walk","sleep","water","breakfast","exercise"]}, {"label": "时间或频率", "terms": ["every","after","before","at ","usually","always","often"]}, {"label": "原因或结果", "terms": ["because","so ","helps","helpful"]}],
+    "connectors": ["because", "so", "when", "after", "before", "and", "but", "then"],
+    "sample": "A healthy habit I want to keep is walking after lunch. I do it every workday for ten minutes. I usually walk outside and get some fresh air. It is helpful because it gives my eyes a rest and helps me feel awake. I feel more ready for the afternoon after I walk. I want to keep this small habit.",
+    "sample_zh": "我想坚持的健康习惯是午饭后散步。每个工作日我都走十分钟。我通常在户外走走，呼吸新鲜空气。这很有帮助，因为它让我的眼睛休息，也帮我更有精神。走完后，我觉得更能准备好迎接下午。我想坚持这个小习惯。"
+  },
+  {
+    "id": "w4", "title": "短文：A Skill I Want to Improve", "level": 3, "minutes": 25, "kind": "short",
+    "source": "应用内置原创短文任务（补充练习，非资料原文）。",
+    "prompt": "写一段 60–80 词的短文，谈谈你想提高的一项技能（不限英语），以及你准备怎样练习。尝试分成“困难—行动—期待”两层意思。",
+    "scenario": "这项技能可以是英语阅读、打字、公开表达、做饭或其他真实目标。用具体的步骤代替空泛的“我会努力”。",
+    "frames": ["One skill I want to improve is ___.", "I find it difficult to ___ because ___.", "To practice, I plan to ___.", "Although ___, I believe ___."],
+    "checklist": ["至少使用一个 because、although、so 或 when 连接意思。", "写 4–7 句；不要只列短语。", "内容与题目有关，不要求使用复杂词汇。"],
+    "min_words": 60, "max_words": 85,
+    "keyword_groups": [{"label": "点明技能", "terms": ["skill","english","reading","writing","speaking","typing","cooking"]}, {"label": "说明练习行动", "terms": ["practice","practise","plan","try","every day","every night","minutes"]}, {"label": "说明困难或期待", "terms": ["difficult","hard","because","although","believe","hope"]}],
+    "connectors": ["because", "although", "so", "when", "before", "after", "but", "however", "and"],
+    "sample": "One skill I want to improve is English reading. I find it difficult to understand a long sentence because I stop at too many new words. To practice, I plan to read one short story every night for fifteen minutes. I will mark new words but not stop at every one. Then I will write two sentences about what I read. Although progress may be slow, I believe a small habit will help me become more confident.",
+    "sample_zh": "我想提高的一项技能是英语阅读。我觉得读懂长句很难，因为我会在太多生词处停下来。为了练习，我计划每晚读一个短故事，读十五分钟。我会标出生词，但不会每个都停下来。然后我会写两句话概括自己读到的内容。虽然进步可能很慢，但我相信小习惯会帮助我更有信心。"
+  }
+]
