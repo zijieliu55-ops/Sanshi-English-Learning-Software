@@ -10,7 +10,7 @@
 
 [获取 Windows 桌面版 2.0.0](releases/2.0.0/exe/叁拾英语.exe) · [操作手册](source/2.0.0/docs/USER_MANUAL.md) · [设计说明书](source/2.0.0/docs/DESIGN.md) · [源码维护说明](source/2.0.0/README.md) · [配套 Skill](releases/2.0.0/skill/)
 
-> **版权声明：** 本仓库公开可见，但**不是开源软件**，未采用 MIT、Apache-2.0、GPL 等开源许可证。原创代码、文档、课程内容和界面的版权归仓库所有者 `zijieliu55-ops` 所有，保留一切未明示授予的权利。详见 [LICENSE](LICENSE)。
+> **版权声明：** 本仓库是专有项目，**不是开源软件**，未采用 MIT、Apache-2.0、GPL 等开源许可证；仓库当前是否公开可见不改变这一权利声明。原创代码、文档、课程内容和界面的版权归仓库所有者 `zijieliu55-ops` 所有，保留一切未明示授予的权利。详见 [LICENSE](LICENSE)。
 
 ## 2.0.0 品牌升级
 
@@ -128,4 +128,4 @@ sanshi-yingyu/
 
 ## 许可
 
-Copyright © 2026 zijieliu55-ops. All rights reserved. 本仓库仅公开可见，不授予复制、修改、再分发、商用或衍生制作的开源许可；第三方依赖和商标适用其各自条款。
+Copyright © 2026 zijieliu55-ops. All rights reserved. 本仓库为专有项目，不授予复制、修改、再分发、商用或衍生制作的开源许可；仓库可见范围不改变这一声明，第三方依赖和商标适用其各自条款。

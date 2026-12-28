@@ -5,12 +5,13 @@ Copyright © 2026 zijieliu55-ops. All rights reserved.
 中文
 ----
 
-本仓库为公开可见的专有软件项目，不是开源软件。除第三方组件、商标及另有
+本仓库为专有软件项目，不是开源软件；无论仓库当前或将来是否公开可见，这一
+权利声明不变。除第三方组件、商标及另有
 书面注明的材料外，本仓库中的原创源代码、文档、界面设计、图标、课程文本、
 练习题、解析、配套 Skill 及其修改版本（以下简称“本项目”）的著作权及其他
 相关权利归 zijieliu55-ops（以下简称“版权所有者”）所有。
 
-本仓库公开可见仅方便他人查看、评估和了解本项目，不构成对任何开源许可证
+仓库可见范围仅供了解本项目的可访问性，不构成对任何开源许可证
 （包括但不限于 MIT、Apache-2.0、GPL、LGPL、AGPL、BSD）或其他著作财产权
 许可的授予。除适用法律明确允许、GitHub 服务条款明确允许，或版权所有者另行
 书面许可外，任何个人或组织不得复制、修改、翻译、改编、汇编、发布、分发、
@@ -29,15 +30,16 @@ AI 输出和外部服务可用性不在保证范围内。
 English
 -------
 
-This repository is a publicly visible, proprietary project. It is NOT open
-source. Unless otherwise expressly stated in writing, copyright and all other
+This repository is a proprietary project. It is NOT open source, regardless
+of whether the repository is currently or later made publicly visible. Unless
+otherwise expressly stated in writing, copyright and all other
 rights in the original source code, documentation, interface designs, icons,
 course texts, exercises, explanations, the companion Skill, and modifications
 thereof (the "Project") are owned by zijieliu55-ops (the "Copyright Owner").
 All rights not expressly granted are reserved.
 
-Public visibility is provided only for viewing and evaluating the Project and
-does not grant any license under MIT, Apache-2.0, GPL, LGPL, AGPL, BSD, or any
+Repository visibility does not grant any license under MIT, Apache-2.0, GPL,
+LGPL, AGPL, BSD, or any
 other open-source or proprietary license. Except as expressly permitted by
 applicable law, by GitHub's Terms of Service, or by a separate prior written
 permission of the Copyright Owner, no person or entity may copy, modify,
