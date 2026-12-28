@@ -1,4 +1,4 @@
-# 叁拾英语 · sanshi-yingyu
+# 叁拾英语 · Sanshi English Learning Software
 
 > 不赶完一本书，先学会眼前这一小阶。
 
