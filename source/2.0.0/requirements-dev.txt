@@ -1,0 +1,4 @@
+-r requirements.txt
+# 仅打包、生成图标与截图时使用；普通学习运行不需要。
+Pillow>=10
+pyinstaller>=6

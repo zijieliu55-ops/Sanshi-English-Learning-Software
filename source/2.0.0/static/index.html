@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e5143">
+  <meta name="description" content="叁拾英语：中文讲解、小步可续的成人英语起步学习工具。">
+  <title>叁拾英语 · 每天走一小阶</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/static/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+  <link rel="manifest" href="/static/site.webmanifest">
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/growth.css">
+  <script src="/static/app.js" defer></script>
+  <script src="/static/growth.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="主导航">
+      <a class="brand" href="#today" data-nav="today" aria-label="叁拾英语首页">
+        <img class="brand-mark" src="/static/icons/sanshi-128.png" width="42" height="42" alt="">
+        <div><div class="brand-name">叁拾英语</div><div class="brand-sub">每天走一小阶</div></div>
+      </a>
+      <div class="nav-label">我的学习</div>
+      <nav class="nav-list" id="nav-list" aria-label="学习导航"></nav>
+      <div class="side-quote">
+        <strong>今天只走一小阶。</strong>
+        两小时不必一次坐满。<br>被打断不丢人，回来接着走。<br>
+        <span class="small" style="color:#aac4b3">内容原创短练 · 本地保存进度</span>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <div><div class="topbar-title" id="top-title">今日学习</div><div class="topbar-sub" id="top-sub">把基础，练成自己的东西</div></div>
+        <div class="top-actions">
+          <button class="btn small resume-pill" id="resume-block" data-act="resume-block" type="button" hidden></button>
+          <button class="btn small pause-btn" id="pause-btn" data-act="pause-study" type="button">暂停 · 先歇一会儿</button>
+          <button class="top-pill ai-pill" id="top-ai" data-nav="settings" type="button" title="查看 AI 连接设置"><span class="dot" id="top-ai-dot"></span><span id="top-ai-text">AI 检查中…</span></button>
+          <div class="top-pill"><span class="dot green"></span><span class="top-user" id="top-user">本机学习者</span></div>
+        </div>
+      </header>
+      <main id="view" tabindex="-1">
+        <div class="loading"><div class="leaf">🌱</div><p>正在翻开今天这一页…</p></div>
+      </main>
+      <footer class="credit">叁拾英语 · 所有记录仅保存在这台电脑上 · 原学习资料保持原样</footer>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="手机导航"></nav>
+  <div class="ai-float" id="ai-float">
+    <section class="ai-chat" id="ai-chat" aria-label="AI 英语答疑" hidden>
+      <div class="ai-chat-head">
+        <div><strong>问 AI 一个小问题</strong><div class="small">AI 补充讲解 · 不替代本地批改与你的原书</div></div>
+        <button class="ai-chat-close" type="button" data-act="ai-chat-toggle" aria-label="关闭 AI 答疑">×</button>
+      </div>
+      <div class="ai-chat-body" id="ai-chat-body" role="log" aria-live="polite"></div>
+      <div class="ai-chat-compose">
+        <textarea id="ai-chat-input" rows="2" maxlength="800" placeholder="例如：为什么这里用 is，不用 are？" aria-label="输入英语问题"></textarea>
+        <button class="btn orange" id="ai-chat-send" type="button" data-act="ai-chat-send">发送</button>
+      </div>
+      <p class="ai-chat-note">可选功能。仅点击发送后，把问题、最近对话和当前页面标题发给已配置的模型；不要输入密码、密钥等隐私。AI 可能出错，语法与翻译请对照本地反馈。</p>
+    </section>
+    <button class="ai-fab" id="ai-fab" type="button" data-act="ai-chat-toggle" aria-expanded="false" aria-controls="ai-chat"><span>问</span> 问 AI</button>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="card" style="margin:30px">请启用浏览器 JavaScript 后再打开叁拾英语。</div></noscript>
+</body>
+</html>
